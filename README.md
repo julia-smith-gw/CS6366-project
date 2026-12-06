@@ -2,9 +2,12 @@
 
 Project for CS6366
 
+
 ## Authors
 
 Julia Smith: julia-smith-gw
+
+claude (Who I had help me unwind a setup snafu with my large tensorflow files and make README setup instructions)
 
 ## Project Description
 
