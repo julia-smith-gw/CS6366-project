@@ -1,8 +1,10 @@
 # CS6366-project
 Project for CS6366
 
+
 ## Authors
 Julia Smith: julia-smith-gw
+claude (Who i had help me unwind a setup snafu with my large tensorflow files)
 
 ## Project Description
 This project is drawn from the list of suggested projects provided by Prof. Klein. This project implements a CNN for detecting single boxes (single regression head) of pets' cute, furry faces. It may be extended to a multi-box detection with further data.
